@@ -50,6 +50,10 @@ from the Gradle build: `process.py` reads the raw Language Transfer audio (in th
 so it needs a gitignored `languagedata/local.properties` with `GEMINI_API_KEY=...`. See `languagedata/README.md`.
 Only touch it to regenerate or adjust that data.
 
+## Wishlist
+
+What is wanted next is in the [wishlist](https://github.com/LukeNeedham/LT-Companion/tree/main/wishlist), one Markdown file per idea.
+
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
