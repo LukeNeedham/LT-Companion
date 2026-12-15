@@ -50,10 +50,6 @@ from the Gradle build: `process.py` reads the raw Language Transfer audio (in th
 so it needs a gitignored `languagedata/local.properties` with `GEMINI_API_KEY=...`. See `languagedata/README.md`.
 Only touch it to regenerate or adjust that data.
 
-## Contributing
-
-Branch from `main`, make the change, and open a pull request. CI must be green before it is merged.
-
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
