@@ -34,7 +34,7 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.R
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.ThickText
 import com.lukeneedham.languagetransfer.ui.util.ext.cutOut
 
@@ -51,7 +51,7 @@ fun LessonHeader(
             .fillMaxWidth()
             .padding(horizontal = 30.dp)
             .background(
-                color = Colors.glassy,
+                color = AppTheme.current.colors.card,
                 shape = RoundedCornerShape(20.dp),
             )
             .padding(horizontal = 5.dp)
@@ -136,8 +136,10 @@ fun LessonHeader(
 @Preview
 @Composable
 private fun Preview() {
-    LessonHeader(
-        lessonNumber = 6,
-        onBack = {},
-    )
+    AppTheme {
+        LessonHeader(
+            lessonNumber = 6,
+            onBack = {},
+        )
+    }
 }

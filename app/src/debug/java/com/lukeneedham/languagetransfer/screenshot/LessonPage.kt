@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.screenshot
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.lukeneedham.languagetransfer.domain.model.CourseLesson
@@ -23,28 +24,30 @@ private fun LessonPageScreenshot() {
         totalDuration = 1_200_000,
         colorScheme = ColorScheme(listOf(0xFF00B4D8, 0xFF00F5D4)),
     )
-    LessonPageContent(
-        lesson = lesson,
-        uiState = LessonUiState.InProgress(
-            currentPosition = lesson.totalDuration / 2,
-            totalDuration = lesson.totalDuration,
-            playingState = PlayingState.Playing,
-            pausepointFractions = emptyList(),
-            playbackSpeed = 1f,
-        ),
-        showDebugLessonControls = false,
-        onBack = {},
-        onMainButtonClick = {},
-        skipBackward = {},
-        togglePlaybackSpeed = {},
-        skipToEnd = {},
-        onSeek = {},
-        jumpForward = {},
-        pausepointReporter = object : PausepointReporter {
-            override fun add() {}
-            override fun remove() {}
-            override fun shiftLater() {}
-            override fun shiftEarlier() {}
-        },
-    )
+    AppTheme {
+        LessonPageContent(
+            lesson = lesson,
+            uiState = LessonUiState.InProgress(
+                currentPosition = lesson.totalDuration / 2,
+                totalDuration = lesson.totalDuration,
+                playingState = PlayingState.Playing,
+                pausepointFractions = emptyList(),
+                playbackSpeed = 1f,
+            ),
+            showDebugLessonControls = false,
+            onBack = {},
+            onMainButtonClick = {},
+            skipBackward = {},
+            togglePlaybackSpeed = {},
+            skipToEnd = {},
+            onSeek = {},
+            jumpForward = {},
+            pausepointReporter = object : PausepointReporter {
+                override fun add() {}
+                override fun remove() {}
+                override fun shiftLater() {}
+                override fun shiftEarlier() {}
+            },
+        )
+    }
 }

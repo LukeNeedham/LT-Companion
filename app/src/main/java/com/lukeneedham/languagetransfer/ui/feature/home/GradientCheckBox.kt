@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.home
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -27,7 +28,7 @@ fun GradientCheckBox(
     colors: List<Color>,
     modifier: Modifier = Modifier,
 ) {
-    val checkColor = Color.White
+    val checkColor = AppTheme.current.colors.textOnGradient
 
     val boxStrokeWidth: Dp = 3.dp // Width of the box stroke
     val boxCornerRadius: Dp = 5.dp // Radius for the box corners
@@ -109,28 +110,30 @@ fun GradientCheckBox(
 
 @Preview(showBackground = true, name = "CheckBoxIcon States Preview")
 @Composable
-fun PreviewCheckBoxStates() {
-    val gradientBlue = listOf(Color.Blue, Color.Cyan)
-    val gradientRed = listOf(Color.Red, Color.Magenta)
-    val gradientGreen = listOf(Color.Green, Color.Yellow)
-    val gradientGrey = listOf(Color.Gray, Color.Black)
-    val gradientSolid = listOf(Color.LightGray, Color.LightGray)
+private fun Preview() {
+    AppTheme {
+        val gradientBlue = listOf(Color.Blue, Color.Cyan)
+        val gradientRed = listOf(Color.Red, Color.Magenta)
+        val gradientGreen = listOf(Color.Green, Color.Yellow)
+        val gradientGrey = listOf(Color.Gray, Color.Black)
+        val gradientSolid = listOf(Color.LightGray, Color.LightGray)
 
-    val gradients = listOf(gradientBlue, gradientRed, gradientGreen, gradientGrey, gradientSolid)
+        val gradients = listOf(gradientBlue, gradientRed, gradientGreen, gradientGrey, gradientSolid)
 
-    Column(
-        verticalArrangement = Arrangement.spacedBy(15.dp),
-        modifier = Modifier.padding(16.dp)
-    ) {
-        gradients.forEach { gradient ->
-            GradientCheckBox(
-                colors = gradient,
-                isChecked = true,
-            )
-            GradientCheckBox(
-                colors = gradient,
-                isChecked = false,
-            )
+        Column(
+            verticalArrangement = Arrangement.spacedBy(15.dp),
+            modifier = Modifier.padding(16.dp)
+        ) {
+            gradients.forEach { gradient ->
+                GradientCheckBox(
+                    colors = gradient,
+                    isChecked = true,
+                )
+                GradientCheckBox(
+                    colors = gradient,
+                    isChecked = false,
+                )
+            }
         }
     }
 }

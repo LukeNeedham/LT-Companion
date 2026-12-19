@@ -15,7 +15,7 @@ import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.lukeneedham.languagetransfer.R
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.ext.cutOut
 
 @Composable
@@ -25,7 +25,7 @@ fun CutOutGlassyButton(
     contentDescription: String?,
     modifier: Modifier = Modifier
 ) {
-    val surface = Colors.glassy
+    val surface = AppTheme.current.colors.card
 
     Box(
         contentAlignment = Alignment.Center,
@@ -49,8 +49,10 @@ fun CutOutGlassyButton(
 @Preview
 @Composable
 private fun Preview() {
-    CutOutGlassyButton(
-        painter = painterResource(R.drawable.ic_play),
-        contentDescription = null,
-    )
+    AppTheme {
+        CutOutGlassyButton(
+            painter = painterResource(R.drawable.ic_play),
+            contentDescription = null,
+        )
+    }
 }

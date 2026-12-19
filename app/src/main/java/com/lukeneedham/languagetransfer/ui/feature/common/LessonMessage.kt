@@ -15,7 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 
 @Composable
 fun LessonMessage(
@@ -28,7 +28,7 @@ fun LessonMessage(
         modifier = modifier
             .padding(horizontal = 40.dp)
             .fillMaxWidth()
-            .background(color = Colors.glassy, shape = RoundedCornerShape(20.dp))
+            .background(color = AppTheme.current.colors.card, shape = RoundedCornerShape(20.dp))
             .padding(20.dp)
     ) {
         Text(
@@ -47,7 +47,9 @@ fun LessonMessage(
 @Preview
 @Composable
 private fun Preview() {
-    LessonMessage(
-        title = "Something!", message = "This is some message",
-    )
+    AppTheme {
+        LessonMessage(
+            title = "Something!", message = "This is some message",
+        )
+    }
 }

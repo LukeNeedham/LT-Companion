@@ -18,7 +18,7 @@ import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.scene.Scene
 import androidx.navigation3.ui.NavDisplay
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 
 /** Owns the back stack and the [NavDisplay]. Called only by `Root`. */
 @Composable
@@ -29,7 +29,7 @@ fun AppNavigation() {
         modifier = Modifier
             .fillMaxSize()
             // Default background for all pages. Avoids a flicker on first load
-            .background(color = Colors.background)
+            .background(color = AppTheme.current.colors.background)
     ) {
         NavDisplay(
             backStack = backStack,

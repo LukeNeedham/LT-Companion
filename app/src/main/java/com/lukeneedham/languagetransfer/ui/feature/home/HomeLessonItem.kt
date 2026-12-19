@@ -22,7 +22,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.ui.feature.home.model.HomeLessonItem
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.DurationFormatter
 import com.lukeneedham.languagetransfer.ui.util.color.ext.toComposeColors
 
@@ -37,7 +37,7 @@ fun LessonItem(
 
     val backgroundMod = when (progress) {
         HomeLessonItem.Progress.Completed,
-        HomeLessonItem.Progress.Locked -> Modifier.background(color = Colors.glassy)
+        HomeLessonItem.Progress.Locked -> Modifier.background(color = AppTheme.current.colors.card)
 
         HomeLessonItem.Progress.Current -> Modifier.background(
             brush = Brush.linearGradient(lessonColors)
@@ -53,9 +53,9 @@ fun LessonItem(
 
     val textColor = when (progress) {
         HomeLessonItem.Progress.Locked,
-        HomeLessonItem.Progress.Completed -> Color.Black
+        HomeLessonItem.Progress.Completed -> AppTheme.current.colors.textPrimary
 
-        HomeLessonItem.Progress.Current -> Color.White
+        HomeLessonItem.Progress.Current -> AppTheme.current.colors.textOnGradient
     }
 
     Row(
@@ -115,12 +115,12 @@ fun LessonItem(
 
         val colors = when (progress) {
             HomeLessonItem.Progress.Locked -> {
-                val color = Color.LightGray
+                val color = AppTheme.current.colors.idleIndicator
                 listOf(color, color)
             }
 
             HomeLessonItem.Progress.Current -> {
-                val color = Color.White
+                val color = AppTheme.current.colors.textOnGradient
                 listOf(color, color)
             }
 

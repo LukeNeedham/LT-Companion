@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.home
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -25,7 +26,7 @@ fun BookmarkIcon(
         Image(
             painter = painterResource(R.drawable.ic_bookmark),
             contentDescription = "Bookmarked",
-            colorFilter = ColorFilter.tint(Color.LightGray),
+            colorFilter = ColorFilter.tint(AppTheme.current.colors.idleIndicator),
             contentScale = ContentScale.FillHeight,
             modifier = Modifier
                 .fillMaxHeight()
@@ -36,5 +37,7 @@ fun BookmarkIcon(
 @Preview
 @Composable
 private fun Preview() {
-    BookmarkIcon()
+    AppTheme {
+        BookmarkIcon()
+    }
 }

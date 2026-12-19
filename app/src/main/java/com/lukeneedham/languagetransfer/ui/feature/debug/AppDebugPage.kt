@@ -37,7 +37,7 @@ import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.R
 import com.lukeneedham.languagetransfer.data.persistence.prefs.PrefsBooleanKey
 import com.lukeneedham.languagetransfer.domain.model.CourseLesson
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.SystemBarsColor
 import com.lukeneedham.languagetransfer.ui.util.color.ColorScheme
 import org.koin.androidx.compose.koinViewModel
@@ -72,7 +72,7 @@ fun AppDebugPage(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(color = Colors.background)
+            .background(color = AppTheme.current.colors.background)
             .systemBarsPadding()
             .verticalScroll(rememberScrollState())
     ) {
@@ -102,7 +102,7 @@ fun AppDebugPage(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Debug", fontSize = 25.sp, color = Color.Black)
+                Text(text = "Debug", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
             }
             Box(
                 modifier = Modifier.size(50.dp)
@@ -155,7 +155,7 @@ private fun PausepointModificationSection(
             .clickable {
                 clipboardManager.setText(AnnotatedString(pausepointModificationsText))
             }
-            .background(color = Colors.glassy, shape = RoundedCornerShape(20.dp))
+            .background(color = AppTheme.current.colors.card, shape = RoundedCornerShape(20.dp))
             .horizontalScroll(rememberScrollState())
             .padding(20.dp)
     ) {
