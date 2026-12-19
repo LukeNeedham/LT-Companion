@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.downloadlanguage
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -85,9 +86,11 @@ internal fun DownloadLanguagePageContent(
 @Preview
 @Composable
 private fun Preview() {
-    DownloadLanguagePageContent(
-        state = DownloadLanguageUiState.Ready,
-        onDownload = {},
-        onContinue = {},
-    )
+    AppTheme {
+        DownloadLanguagePageContent(
+            state = DownloadLanguageUiState.Ready,
+            onDownload = {},
+            onContinue = {},
+        )
+    }
 }

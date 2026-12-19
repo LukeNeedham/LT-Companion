@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.lesson
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.lukeneedham.languagetransfer.domain.model.CourseLesson
@@ -57,17 +58,19 @@ internal fun LessonPageContent(
 @Preview
 @Composable
 private fun Preview() {
-    LessonPageContent(
-        lesson = MockDataLesson.lesson,
-        uiState = MockDataLesson.state,
-        onBack = {},
-        onMainButtonClick = {},
-        skipBackward = {},
-        togglePlaybackSpeed = {},
-        skipToEnd = {},
-        jumpForward = {},
-        onSeek = {},
-        pausepointReporter = MockDataLesson.pausepointReporter,
-        showDebugLessonControls = false,
-    )
+    AppTheme {
+        LessonPageContent(
+            lesson = MockDataLesson.lesson,
+            uiState = MockDataLesson.state,
+            onBack = {},
+            onMainButtonClick = {},
+            skipBackward = {},
+            togglePlaybackSpeed = {},
+            skipToEnd = {},
+            jumpForward = {},
+            onSeek = {},
+            pausepointReporter = MockDataLesson.pausepointReporter,
+            showDebugLessonControls = false,
+        )
+    }
 }

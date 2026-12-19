@@ -30,7 +30,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.R
 import com.lukeneedham.languagetransfer.domain.model.CourseLesson
-import com.lukeneedham.languagetransfer.ui.theme.Colors
 import com.lukeneedham.languagetransfer.ui.util.SystemBarsColor
 import org.koin.androidx.compose.koinViewModel
 

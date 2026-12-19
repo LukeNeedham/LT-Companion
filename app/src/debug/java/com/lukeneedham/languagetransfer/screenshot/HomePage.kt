@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.screenshot
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
@@ -23,17 +24,19 @@ private fun HomePageScreenshot() {
         totalDuration = 1_200_000,
         colorScheme = ColorScheme(colors),
     )
-    HomePageContent(
-        state = HomeUiState.Success(
-            lessons = listOf(
-                HomeLessonItem(lesson(1, "Course Introduction", listOf(0xFFFF6B6B, 0xFFFECE00)), HomeLessonItem.Progress.Completed, hasBookmark = false),
-                HomeLessonItem(lesson(2, "Making Sentences", listOf(0xFF7B00FF, 0xFFFF00FF)), HomeLessonItem.Progress.Completed, hasBookmark = false),
-                HomeLessonItem(lesson(3, "Asking Questions", listOf(0xFF00B4D8, 0xFF00F5D4)), HomeLessonItem.Progress.Current, hasBookmark = true),
-                HomeLessonItem(lesson(4, "Past and Future", listOf(0xFF4361EE, 0xFF4CC9F0)), HomeLessonItem.Progress.Locked, hasBookmark = false),
+    AppTheme {
+        HomePageContent(
+            state = HomeUiState.Success(
+                lessons = listOf(
+                    HomeLessonItem(lesson(1, "Course Introduction", listOf(0xFFFF6B6B, 0xFFFECE00)), HomeLessonItem.Progress.Completed, hasBookmark = false),
+                    HomeLessonItem(lesson(2, "Making Sentences", listOf(0xFF7B00FF, 0xFFFF00FF)), HomeLessonItem.Progress.Completed, hasBookmark = false),
+                    HomeLessonItem(lesson(3, "Asking Questions", listOf(0xFF00B4D8, 0xFF00F5D4)), HomeLessonItem.Progress.Current, hasBookmark = true),
+                    HomeLessonItem(lesson(4, "Past and Future", listOf(0xFF4361EE, 0xFF4CC9F0)), HomeLessonItem.Progress.Locked, hasBookmark = false),
+                ),
             ),
-        ),
-        lessonListState = rememberLazyListState(),
-        onLessonClick = {},
-        onSettingsClick = {},
-    )
+            lessonListState = rememberLazyListState(),
+            onLessonClick = {},
+            onSettingsClick = {},
+        )
+    }
 }

@@ -26,7 +26,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.common.ui.DebugButton
 import com.lukeneedham.languagetransfer.R
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.SystemBarsColor
 
 @Composable
@@ -39,7 +39,7 @@ internal fun SettingsPageContent(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(color = Colors.background)
+            .background(color = AppTheme.current.background)
             .systemBarsPadding()
     ) {
         Row(
@@ -65,7 +65,7 @@ internal fun SettingsPageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Settings", fontSize = 25.sp, color = Color.Black)
+                Text(text = "Settings", fontSize = 25.sp, color = AppTheme.current.textPrimary)
             }
             Box(modifier = Modifier.size(50.dp))
         }
@@ -80,5 +80,7 @@ internal fun SettingsPageContent(
 @Preview
 @Composable
 private fun Preview() {
-    SettingsPageContent(onBack = {}, onOpenDebug = {})
+    AppTheme {
+        SettingsPageContent(onBack = {}, onOpenDebug = {})
+    }
 }

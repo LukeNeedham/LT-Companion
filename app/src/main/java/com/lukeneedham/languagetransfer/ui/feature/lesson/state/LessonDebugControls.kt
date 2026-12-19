@@ -24,7 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.ui.feature.lesson.MockDataLesson
 import com.lukeneedham.languagetransfer.ui.feature.lesson.pausepointreport.PausepointReporter
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 
 @Composable
 fun LessonDebugControls(
@@ -35,7 +35,7 @@ fun LessonDebugControls(
     jumpForward: () -> Unit,
     pausepointReporter: PausepointReporter,
 ) {
-    val surface = Colors.glassy
+    val surface = AppTheme.current.card
 
     val shape = RoundedCornerShape(20.dp)
     Row(
@@ -120,7 +120,7 @@ private fun RowScope.Button(
         Text(
             text = text,
             textAlign = TextAlign.Center,
-            color = Color.Black,
+            color = AppTheme.current.textPrimary,
             fontSize = 12.sp,
         )
     }
@@ -128,13 +128,15 @@ private fun RowScope.Button(
 
 @Preview
 @Composable
-internal fun PreviewLessonDebugControls() {
-    LessonDebugControls(
-        speed = 1f,
-        togglePlaybackSpeed = {},
-        skipToEnd = {},
-        jumpBackward = {},
-        jumpForward = {},
-        pausepointReporter = MockDataLesson.pausepointReporter,
-    )
+private fun Preview() {
+    AppTheme {
+        LessonDebugControls(
+            speed = 1f,
+            togglePlaybackSpeed = {},
+            skipToEnd = {},
+            jumpBackward = {},
+            jumpForward = {},
+            pausepointReporter = MockDataLesson.pausepointReporter,
+        )
+    }
 }

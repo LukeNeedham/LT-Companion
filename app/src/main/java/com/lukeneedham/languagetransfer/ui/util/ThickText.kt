@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.util
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -41,8 +42,10 @@ fun ThickText(
 @Preview
 @Composable
 private fun Preview() {
-    ThickText(
-        text = "Test",
-        style = TextStyle(),
-    )
+    AppTheme {
+        ThickText(
+            text = "Test",
+            style = TextStyle(),
+        )
+    }
 }

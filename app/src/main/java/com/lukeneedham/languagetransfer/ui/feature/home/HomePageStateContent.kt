@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.home
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -86,12 +87,12 @@ fun HomePageStateContent(
             ) {
                 Text(
                     text = "Error loading course",
-                    color = Color.Black,
+                    color = AppTheme.current.textPrimary,
                     fontSize = 20.sp,
                 )
                 Text(
                     text = state.message,
-                    color = Color.Black,
+                    color = AppTheme.current.textPrimary,
                     fontSize = 16.sp,
                 )
             }

@@ -1,0 +1,11 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj26xYSoxWhdPw54v6AY",
+  "description": "Gives the app its own theme. `AppTheme` now provides one `AppThemeValues` through `LocalAppTheme`, read as `AppTheme.current`: colours named for their use (`background`, `card`, `textPrimary`, `textOnGradient`, `idleIndicator`, `progressTrack`) plus `fontFamily`. No text styles or shapes.\n\nThe palette keeps today's look exactly (the app is light only, so there is no dark variant): the old `Colors.background` and `Colors.glassy` and the hard-coded black, white and light grey of the lists, lesson screens and debug pages now come from the theme. The unused Material template colours and `Typography` are removed, and the library debug pages are themed through `toDebugTheme()`. Previews and the README screenshots are wrapped in `AppTheme`. Lesson gradients, which come from each lesson's own colour scheme, and the preview-only sample colours are unchanged.",
+  "testing": [
+    "Open the app and check the lesson list looks as before: light grey background, translucent white cards, black text, light grey checkboxes on locked lessons.",
+    "Check the current lesson shows white text on its coloured gradient, and completed lessons show a gradient checkbox with a white tick.",
+    "Open a lesson and check the progress bar track and the translucent buttons and header look as before.",
+    "Open Settings and the debug pages and check the background and text colours look as before."
+  ]
+}

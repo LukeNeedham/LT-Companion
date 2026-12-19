@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.lesson.component
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -134,19 +135,21 @@ fun LessonProgressBar(
 @Preview
 @Composable
 private fun Preview() {
-    // Sample pause points at 25%, 50%, and 75% of the progress bar
-    val samplePausePoints = listOf(0f, 0.25f, 0.5f, 0.75f, 1f)
-    Box(
-        modifier = Modifier.background(
-            Brush.linearGradient(
-                listOf(Color.Red, Color.Black)
+    AppTheme {
+        // Sample pause points at 25%, 50%, and 75% of the progress bar
+        val samplePausePoints = listOf(0f, 0.25f, 0.5f, 0.75f, 1f)
+        Box(
+            modifier = Modifier.background(
+                Brush.linearGradient(
+                    listOf(Color.Red, Color.Black)
+                )
             )
-        )
-    ) {
-        LessonProgressBar(
-            progressFraction = 0.6f,
-            pausepointFractions = samplePausePoints,
-            trackColor = Color.White,
-        )
+        ) {
+            LessonProgressBar(
+                progressFraction = 0.6f,
+                pausepointFractions = samplePausePoints,
+                trackColor = AppTheme.current.progressTrack,
+            )
+        }
     }
 }

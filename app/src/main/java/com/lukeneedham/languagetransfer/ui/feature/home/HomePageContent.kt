@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.lukeneedham.languagetransfer.R
 import com.lukeneedham.languagetransfer.domain.model.CourseLesson
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.SystemBarsColor
 import org.koin.androidx.compose.koinViewModel
 
@@ -47,7 +47,7 @@ internal fun HomePageContent(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier
             .fillMaxSize()
-            .background(color = Colors.background)
+            .background(color = AppTheme.current.background)
             .statusBarsPadding()
     ) {
         Row(
@@ -63,7 +63,7 @@ internal fun HomePageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Spanish", fontSize = 25.sp, color = Color.Black)
+                Text(text = "Spanish", fontSize = 25.sp, color = AppTheme.current.textPrimary)
             }
             Box(
                 contentAlignment = Alignment.Center,
@@ -97,10 +97,12 @@ internal fun HomePageContent(
 @Preview
 @Composable
 private fun Preview() {
-    HomePageContent(
-        state = HomeUiState.Loading,
-        lessonListState = rememberLazyListState(),
-        onLessonClick = {},
-        onSettingsClick = {},
-    )
+    AppTheme {
+        HomePageContent(
+            state = HomeUiState.Loading,
+            lessonListState = rememberLazyListState(),
+            onLessonClick = {},
+            onSettingsClick = {},
+        )
+    }
 }

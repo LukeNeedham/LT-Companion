@@ -20,7 +20,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.lukeneedham.languagetransfer.ui.theme.Colors
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import com.lukeneedham.languagetransfer.ui.util.DurationFormatter
 import com.lukeneedham.languagetransfer.util.model.Millis
 
@@ -39,7 +39,7 @@ fun LessonDurationBar(
 
     val progressFraction = getProgressFraction()
 
-    val color = Colors.glassy
+    val color = AppTheme.current.card
     Column(modifier = modifier) {
         Box(
             modifier = Modifier.pointerInput(Unit) {
@@ -82,18 +82,20 @@ fun LessonDurationBar(
 @Preview
 @Composable
 private fun Preview() {
-    Box(
-        modifier = Modifier.background(
-            Brush.linearGradient(
-                listOf(Color.Red, Color.Black)
+    AppTheme {
+        Box(
+            modifier = Modifier.background(
+                Brush.linearGradient(
+                    listOf(Color.Red, Color.Black)
+                )
             )
-        )
-    ) {
-        LessonDurationBar(
-            currentPosition = 10,
-            duration = 300,
-            pausepointFractions = listOf(0.4f, 0.7f, 0.9f),
-            onSeek = {},
-        )
+        ) {
+            LessonDurationBar(
+                currentPosition = 10,
+                duration = 300,
+                pausepointFractions = listOf(0.4f, 0.7f, 0.9f),
+                onSeek = {},
+            )
+        }
     }
 }

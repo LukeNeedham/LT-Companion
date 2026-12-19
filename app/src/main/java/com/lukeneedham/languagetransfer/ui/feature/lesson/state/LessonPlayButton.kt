@@ -1,5 +1,6 @@
 package com.lukeneedham.languagetransfer.ui.feature.lesson.state
 
+import com.lukeneedham.languagetransfer.ui.theme.AppTheme
 import androidx.compose.animation.graphics.res.animatedVectorResource
 import androidx.compose.animation.graphics.res.rememberAnimatedVectorPainter
 import androidx.compose.animation.graphics.vector.AnimatedImageVector
@@ -40,13 +41,15 @@ fun LessonPlayButton(
 
 @Preview
 @Composable
-internal fun PreviewLessonPlayButton() {
-    Box(
-        modifier = Modifier.background(color = Color.Red)
-    ) {
-        LessonPlayButton(
-            onClick = {},
-            isPaused = false,
-        )
+private fun Preview() {
+    AppTheme {
+        Box(
+            modifier = Modifier.background(color = Color.Red)
+        ) {
+            LessonPlayButton(
+                onClick = {},
+                isPaused = false,
+            )
+        }
     }
 }
