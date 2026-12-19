@@ -8,5 +8,5 @@ fun AppThemeValues.toDebugTheme() = DebugTheme(
     onBackground = colors.textPrimary,
     surface = colors.card,
     onSurface = colors.textPrimary,
-    fontFamily = fontFamily,
+    fontFamily = typefaces.body,
 )

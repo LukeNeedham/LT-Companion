@@ -1,16 +1,15 @@
 package com.lukeneedham.languagetransfer.ui.theme
 
 import androidx.compose.runtime.Immutable
-import androidx.compose.ui.text.font.FontFamily
 
 /**
- * What the theme holds, in groups: the [colors] and the typeface. Read with `AppTheme.current`, so a colour is
+ * What the theme holds, in groups: the [colors] and the [typefaces]. Read with `AppTheme.current`, so a colour is
  * `AppTheme.current.colors.background`. No text styles: each composable sets its own size.
  */
 @Immutable
 data class AppThemeValues(
     val colors: AppColors,
-    val fontFamily: FontFamily,
+    val typefaces: AppTypefaces,
 )
 
-internal val LightAppThemeValues = AppThemeValues(colors = LightAppColors, fontFamily = FontFamily.Default)
+internal val LightAppThemeValues = AppThemeValues(colors = LightAppColors, typefaces = DefaultAppTypefaces)
