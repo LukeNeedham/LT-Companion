@@ -51,7 +51,7 @@ fun LessonHeader(
             .fillMaxWidth()
             .padding(horizontal = 30.dp)
             .background(
-                color = AppTheme.current.card,
+                color = AppTheme.current.colors.card,
                 shape = RoundedCornerShape(20.dp),
             )
             .padding(horizontal = 5.dp)

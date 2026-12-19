@@ -29,7 +29,7 @@ fun AppNavigation() {
         modifier = Modifier
             .fillMaxSize()
             // Default background for all pages. Avoids a flicker on first load
-            .background(color = AppTheme.current.background)
+            .background(color = AppTheme.current.colors.background)
     ) {
         NavDisplay(
             backStack = backStack,

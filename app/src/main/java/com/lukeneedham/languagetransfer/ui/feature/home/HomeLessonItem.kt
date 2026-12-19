@@ -37,7 +37,7 @@ fun LessonItem(
 
     val backgroundMod = when (progress) {
         HomeLessonItem.Progress.Completed,
-        HomeLessonItem.Progress.Locked -> Modifier.background(color = AppTheme.current.card)
+        HomeLessonItem.Progress.Locked -> Modifier.background(color = AppTheme.current.colors.card)
 
         HomeLessonItem.Progress.Current -> Modifier.background(
             brush = Brush.linearGradient(lessonColors)
@@ -53,9 +53,9 @@ fun LessonItem(
 
     val textColor = when (progress) {
         HomeLessonItem.Progress.Locked,
-        HomeLessonItem.Progress.Completed -> AppTheme.current.textPrimary
+        HomeLessonItem.Progress.Completed -> AppTheme.current.colors.textPrimary
 
-        HomeLessonItem.Progress.Current -> AppTheme.current.textOnGradient
+        HomeLessonItem.Progress.Current -> AppTheme.current.colors.textOnGradient
     }
 
     Row(
@@ -115,12 +115,12 @@ fun LessonItem(
 
         val colors = when (progress) {
             HomeLessonItem.Progress.Locked -> {
-                val color = AppTheme.current.idleIndicator
+                val color = AppTheme.current.colors.idleIndicator
                 listOf(color, color)
             }
 
             HomeLessonItem.Progress.Current -> {
-                val color = AppTheme.current.textOnGradient
+                val color = AppTheme.current.colors.textOnGradient
                 listOf(color, color)
             }
 

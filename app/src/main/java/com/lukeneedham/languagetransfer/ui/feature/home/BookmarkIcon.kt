@@ -26,7 +26,7 @@ fun BookmarkIcon(
         Image(
             painter = painterResource(R.drawable.ic_bookmark),
             contentDescription = "Bookmarked",
-            colorFilter = ColorFilter.tint(AppTheme.current.idleIndicator),
+            colorFilter = ColorFilter.tint(AppTheme.current.colors.idleIndicator),
             contentScale = ContentScale.FillHeight,
             modifier = Modifier
                 .fillMaxHeight()

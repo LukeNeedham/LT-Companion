@@ -72,7 +72,7 @@ fun AppDebugPage(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(color = AppTheme.current.background)
+            .background(color = AppTheme.current.colors.background)
             .systemBarsPadding()
             .verticalScroll(rememberScrollState())
     ) {
@@ -102,7 +102,7 @@ fun AppDebugPage(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Debug", fontSize = 25.sp, color = AppTheme.current.textPrimary)
+                Text(text = "Debug", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
             }
             Box(
                 modifier = Modifier.size(50.dp)
@@ -155,7 +155,7 @@ private fun PausepointModificationSection(
             .clickable {
                 clipboardManager.setText(AnnotatedString(pausepointModificationsText))
             }
-            .background(color = AppTheme.current.card, shape = RoundedCornerShape(20.dp))
+            .background(color = AppTheme.current.colors.card, shape = RoundedCornerShape(20.dp))
             .horizontalScroll(rememberScrollState())
             .padding(20.dp)
     ) {

@@ -25,7 +25,7 @@ fun CutOutGlassyButton(
     contentDescription: String?,
     modifier: Modifier = Modifier
 ) {
-    val surface = AppTheme.current.card
+    val surface = AppTheme.current.colors.card
 
     Box(
         contentAlignment = Alignment.Center,

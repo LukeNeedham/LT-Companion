@@ -39,7 +39,7 @@ fun LessonDurationBar(
 
     val progressFraction = getProgressFraction()
 
-    val color = AppTheme.current.card
+    val color = AppTheme.current.colors.card
     Column(modifier = modifier) {
         Box(
             modifier = Modifier.pointerInput(Unit) {

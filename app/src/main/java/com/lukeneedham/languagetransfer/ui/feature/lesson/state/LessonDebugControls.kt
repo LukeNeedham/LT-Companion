@@ -35,7 +35,7 @@ fun LessonDebugControls(
     jumpForward: () -> Unit,
     pausepointReporter: PausepointReporter,
 ) {
-    val surface = AppTheme.current.card
+    val surface = AppTheme.current.colors.card
 
     val shape = RoundedCornerShape(20.dp)
     Row(
@@ -120,7 +120,7 @@ private fun RowScope.Button(
         Text(
             text = text,
             textAlign = TextAlign.Center,
-            color = AppTheme.current.textPrimary,
+            color = AppTheme.current.colors.textPrimary,
             fontSize = 12.sp,
         )
     }

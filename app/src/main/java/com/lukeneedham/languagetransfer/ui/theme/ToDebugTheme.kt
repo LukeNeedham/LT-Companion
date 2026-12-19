@@ -4,9 +4,9 @@ import com.lukeneedham.common.ui.DebugTheme
 
 /** What the shared library's debug pages are drawn with, so that they match the app. */
 fun AppThemeValues.toDebugTheme() = DebugTheme(
-    background = background,
-    onBackground = textPrimary,
-    surface = card,
-    onSurface = textPrimary,
+    background = colors.background,
+    onBackground = colors.textPrimary,
+    surface = colors.card,
+    onSurface = colors.textPrimary,
     fontFamily = fontFamily,
 )

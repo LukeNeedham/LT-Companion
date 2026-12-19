@@ -148,7 +148,7 @@ private fun Preview() {
             LessonProgressBar(
                 progressFraction = 0.6f,
                 pausepointFractions = samplePausePoints,
-                trackColor = AppTheme.current.progressTrack,
+                trackColor = AppTheme.current.colors.progressTrack,
             )
         }
     }

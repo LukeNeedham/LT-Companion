@@ -28,7 +28,7 @@ fun LessonMessage(
         modifier = modifier
             .padding(horizontal = 40.dp)
             .fillMaxWidth()
-            .background(color = AppTheme.current.card, shape = RoundedCornerShape(20.dp))
+            .background(color = AppTheme.current.colors.card, shape = RoundedCornerShape(20.dp))
             .padding(20.dp)
     ) {
         Text(

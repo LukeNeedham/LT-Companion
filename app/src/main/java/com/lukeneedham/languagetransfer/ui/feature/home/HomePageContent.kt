@@ -47,7 +47,7 @@ internal fun HomePageContent(
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier
             .fillMaxSize()
-            .background(color = AppTheme.current.background)
+            .background(color = AppTheme.current.colors.background)
             .statusBarsPadding()
     ) {
         Row(
@@ -63,7 +63,7 @@ internal fun HomePageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Spanish", fontSize = 25.sp, color = AppTheme.current.textPrimary)
+                Text(text = "Spanish", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
             }
             Box(
                 contentAlignment = Alignment.Center,

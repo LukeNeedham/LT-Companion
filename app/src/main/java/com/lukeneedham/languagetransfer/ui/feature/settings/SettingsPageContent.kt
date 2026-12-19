@@ -39,7 +39,7 @@ internal fun SettingsPageContent(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(color = AppTheme.current.background)
+            .background(color = AppTheme.current.colors.background)
             .systemBarsPadding()
     ) {
         Row(
@@ -65,7 +65,7 @@ internal fun SettingsPageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Settings", fontSize = 25.sp, color = AppTheme.current.textPrimary)
+                Text(text = "Settings", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
             }
             Box(modifier = Modifier.size(50.dp))
         }
