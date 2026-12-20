@@ -20,15 +20,20 @@ data class AppThemeValues(
         val background: Color,
         /** Translucent cards, bars and buttons sitting on the [background] or on a lesson gradient. */
         val card: Color,
-        /** The text on the [background] and on a [card]. */
-        val textPrimary: Color,
-        /** Text and icons on a lesson's coloured gradient. */
-        val textOnGradient: Color,
+        val text: Text,
         /** Outline of a lesson checkbox that is not completed, and the bookmark icon. */
         val idleIndicator: Color,
         /** The unfilled track of the lesson progress bar. */
         val progressTrack: Color,
-    )
+    ) {
+        @Immutable
+        data class Text(
+            /** The text on the [background] and on a [card]. */
+            val primary: Color,
+            /** Text and icons on a lesson's coloured gradient. */
+            val onGradient: Color,
+        )
+    }
 
     /** Every typeface the app uses, named for what it is used for. */
     @Immutable

@@ -53,9 +53,9 @@ fun LessonItem(
 
     val textColor = when (progress) {
         HomeLessonItem.Progress.Locked,
-        HomeLessonItem.Progress.Completed -> AppTheme.current.colors.textPrimary
+        HomeLessonItem.Progress.Completed -> AppTheme.current.colors.text.primary
 
-        HomeLessonItem.Progress.Current -> AppTheme.current.colors.textOnGradient
+        HomeLessonItem.Progress.Current -> AppTheme.current.colors.text.onGradient
     }
 
     Row(
@@ -120,7 +120,7 @@ fun LessonItem(
             }
 
             HomeLessonItem.Progress.Current -> {
-                val color = AppTheme.current.colors.textOnGradient
+                val color = AppTheme.current.colors.text.onGradient
                 listOf(color, color)
             }
 

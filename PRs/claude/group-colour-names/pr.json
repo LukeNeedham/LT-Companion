@@ -1,0 +1,10 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj234TYYkr7pnEE7WPzK",
+  "description": "Groups the colours of the app theme that belong together, as the Theme convention of ci-workflows asks (`docs/app-conventions.md`, *Theme*, see ci-workflows PR #118): as soon as two colours share a name prefix or are used for the same component, they are a nested group. Only names and nesting change, no value does.\n\n- `textPrimary` and `textOnGradient` are `text.primary` and `text.onGradient`. `background`, `card`, `idleIndicator` and `progressTrack` have no partner and stay flat.\n- The group is a nested class of `AppThemeValues.Colors` (`Text`), built in `LightColors.kt` (the app has one look).\n\nThe look should not change. The Kotlin was not compiled here, so the build on CI is the test.",
+  "testing": [
+    "Open each page of the app and check that the background, the cards and the text look as before.",
+    "Check the text drawn on the gradient, the idle indicator and the progress track.",
+    "Open the debug pages and check that their colours still match the app."
+  ]
+}
