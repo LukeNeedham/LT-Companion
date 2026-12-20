@@ -6,8 +6,10 @@ import androidx.compose.ui.graphics.Color
 internal val LightColors = AppThemeValues.Colors(
     background = Color(0xFFE9E9E9),
     card = Color.White.copy(alpha = 0.7f),
-    textPrimary = Color.Black,
-    textOnGradient = Color.White,
+    text = AppThemeValues.Colors.Text(
+        primary = Color.Black,
+        onGradient = Color.White,
+    ),
     idleIndicator = Color.LightGray,
     progressTrack = Color.White,
 )

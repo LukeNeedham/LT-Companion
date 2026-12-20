@@ -28,7 +28,7 @@ fun GradientCheckBox(
     colors: List<Color>,
     modifier: Modifier = Modifier,
 ) {
-    val checkColor = AppTheme.current.colors.textOnGradient
+    val checkColor = AppTheme.current.colors.text.onGradient
 
     val boxStrokeWidth: Dp = 3.dp // Width of the box stroke
     val boxCornerRadius: Dp = 5.dp // Radius for the box corners

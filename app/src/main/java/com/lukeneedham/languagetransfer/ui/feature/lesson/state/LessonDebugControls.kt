@@ -120,7 +120,7 @@ private fun RowScope.Button(
         Text(
             text = text,
             textAlign = TextAlign.Center,
-            color = AppTheme.current.colors.textPrimary,
+            color = AppTheme.current.colors.text.primary,
             fontSize = 12.sp,
         )
     }

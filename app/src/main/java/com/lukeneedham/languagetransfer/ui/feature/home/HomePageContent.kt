@@ -63,7 +63,7 @@ internal fun HomePageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Spanish", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
+                Text(text = "Spanish", fontSize = 25.sp, color = AppTheme.current.colors.text.primary)
             }
             Box(
                 contentAlignment = Alignment.Center,

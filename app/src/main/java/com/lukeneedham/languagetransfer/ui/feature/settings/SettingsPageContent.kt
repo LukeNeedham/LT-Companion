@@ -65,7 +65,7 @@ internal fun SettingsPageContent(
                 contentAlignment = Alignment.Center,
                 modifier = Modifier.weight(1f)
             ) {
-                Text(text = "Settings", fontSize = 25.sp, color = AppTheme.current.colors.textPrimary)
+                Text(text = "Settings", fontSize = 25.sp, color = AppTheme.current.colors.text.primary)
             }
             Box(modifier = Modifier.size(50.dp))
         }

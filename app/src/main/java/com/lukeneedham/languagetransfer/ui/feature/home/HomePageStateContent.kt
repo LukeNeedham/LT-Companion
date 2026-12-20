@@ -87,12 +87,12 @@ fun HomePageStateContent(
             ) {
                 Text(
                     text = "Error loading course",
-                    color = AppTheme.current.colors.textPrimary,
+                    color = AppTheme.current.colors.text.primary,
                     fontSize = 20.sp,
                 )
                 Text(
                     text = state.message,
-                    color = AppTheme.current.colors.textPrimary,
+                    color = AppTheme.current.colors.text.primary,
                     fontSize = 16.sp,
                 )
             }
