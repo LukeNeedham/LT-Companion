@@ -1,0 +1,9 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj24866KCvSSAyRwNvQj",
+  "description": "The three plugins `kotlin-parcelize`, `plugin.serialization` and `com.google.devtools.ksp` were applied by their id (the last two with an inline version in `build.gradle.kts` and `app/build.gradle.kts`). They are now entries of `gradle/libs.versions.toml` (`ksp` is a new version, the other two use the `kotlin` version, which is the one they had) and are applied with `alias(libs.plugins.…)`, with `apply false` in the root build file like the other plugins. The versions do not change: this is a move, not an upgrade.\n\nIt is needed by the new version catalog check of the `conventions` job in `LukeNeedham/ci-workflows` (every plugin is `alias(libs.plugins.x)`), which this app would otherwise fail.",
+  "testing": [
+    "Check that the app builds and starts as before: this PR changes only how three Gradle plugins are declared.",
+    "Check that a feature that uses the plugins still works: play a lesson (the course data is parsed with kotlinx.serialization, the database uses Room with KSP, and screens pass Parcelable arguments)."
+  ]
+}
